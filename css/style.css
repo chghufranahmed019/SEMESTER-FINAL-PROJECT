@@ -1,1 +1,150 @@
 
+/* =================================
+   DISCOVER PAKISTAN
+   Travel & Tourism Website
+   Group 05 - EE 25 B
+================================= */
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f8f3;
+    color: #26352e;
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* 2. NAVIGATION BAR */
+
+header {
+    background-color: #10271f;
+    position: relative;
+    width: 100%;
+}
+
+.navbar {
+    min-height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 7%;
+    gap: 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #d8b56d;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d8b56d;
+}
+
+
+/* 3. HERO SECTION */
+
+.hero {
+    min-height: 590px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 10%;
+
+    color: white;
+
+    background:
+    linear-gradient(
+        rgba(8, 25, 18, 0.55),
+        rgba(8, 25, 18, 0.65)
+    ),
+    url('../images/hunza.jpg');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.subtitle {
+    color: #e5c47c;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #e5c47c;
+}
+
+.hero-content > p:not(.subtitle) {
+    font-size: 17px;
+    max-width: 600px;
+    margin-bottom: 30px;
+    color: #f1f1f1;
+}
+
+
+/* 4. BUTTONS */
+
+.btn {
+    display: inline-block;
+    background-color: #d8b56d;
+    color: #10271f;
+
+    padding: 13px 24px;
+    margin: 5px 8px 5px 0;
+
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
