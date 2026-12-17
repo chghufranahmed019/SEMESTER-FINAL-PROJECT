@@ -1,1 +1,120 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip | Discover Pakistan</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="../index.html" class="logo">
+            DISCOVER <span>PAKISTAN</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Tour Packages</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-banner">
+        <h1>Book Your Adventure</h1>
+        <p>Your Journey Across Pakistan Starts Here</p>
+    </section>
+
+    <section class="booking-section">
+
+        <div class="booking-heading">
+            <h2>Plan Your Trip With Us</h2>
+            <p>Fill out the form below to plan your memorable journey.</p>
+        </div>
+
+        <form id="bookingForm" class="booking-form">
+
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="03XXXXXXXXX" required
+                       pattern="[0-9]{11}">
+            </div>
+
+            <div class="form-group">
+                <label for="destination">Select Destination</label>
+                <select id="destination" name="destination" required>
+                    <option value="">Choose a destination</option>
+                    <option value="Hunza Valley">Hunza Valley</option>
+                    <option value="Skardu">Skardu</option>
+                    <option value="Swat Valley">Swat Valley</option>
+                    <option value="Naran Kaghan">Naran Kaghan</option>
+                    <option value="Murree">Murree</option>
+                    <option value="Fairy Meadows">Fairy Meadows</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="travelDate">Travel Date</label>
+                <input type="date" id="travelDate"
+                       name="travelDate" required>
+            </div>
+
+            <div class="form-group">
+                <label for="travelers">Number of Travelers</label>
+                <input type="number" id="travelers"
+                       name="travelers" min="1" max="20"
+                       placeholder="Enter number of travelers" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Additional Message</label>
+                <textarea id="message" name="message"
+                          rows="4"
+                          placeholder="Any special requests?"></textarea>
+            </div>
+
+            <button type="submit" class="btn">
+                Submit Booking
+            </button>
+
+            <p id="formMessage" class="form-message"
+               aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+    <h3>DISCOVER PAKISTAN</h3>
+    <p>Explore Beyond Boundaries</p>
+    <p>ICT Semester Project | Group 05 | EE 25 B</p>
+    <p>&copy; 2026 Discover Pakistan. All Rights Reserved.</p>
+</footer>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>
