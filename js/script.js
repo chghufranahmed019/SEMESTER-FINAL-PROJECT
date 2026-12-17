@@ -20,3 +20,13 @@ bookingForm.addEventListener("submit", function(event) {
         formMessage.textContent = "Please fill in all required fields.";
         return;
     }
+    
+    formMessage.style.color = "#174d36";
+
+    formMessage.textContent =
+        "Thank you, " + name +
+        "! Your trip request for " + destination +
+        " has been received. We will contact you soon.";
+
+    bookingForm.reset();
+});
