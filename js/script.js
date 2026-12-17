@@ -9,3 +9,14 @@ bookingForm.addEventListener("submit", function(event) {
     const name = document.getElementById("name").value.trim();
     const email = document.getElementById("email").value.trim();
     const phone = document.getElementById("phone").value.trim();
+  const destination = document.getElementById("destination").value;
+    const travelDate = document.getElementById("travelDate").value;
+    const travelers = document.getElementById("travelers").value;
+
+    if (!name || !email || !phone || !destination ||
+        !travelDate || !travelers) {
+
+        formMessage.style.color = "red";
+        formMessage.textContent = "Please fill in all required fields.";
+        return;
+    }
