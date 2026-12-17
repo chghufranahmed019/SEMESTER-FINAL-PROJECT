@@ -298,3 +298,547 @@ footer p {
 
     .navbar {
         flex-direction: column;
+        padding: 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .destination-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-content > p:not(.subtitle) {
+        font-size: 15px;
+    }
+
+    .intro {
+        padding: 50px 7%;
+    }
+
+    .popular,
+    .team {
+        padding: 45px 6%;
+    }
+
+    .intro h2,
+    .popular h2,
+    .team h2 {
+        font-size: 26px;
+    }
+
+    .destination-container {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card img {
+        height: 220px;
+    }
+
+    .team-card {
+        width: 100%;
+    }
+}
+
+/* =================================
+   DESTINATIONS PAGE
+================================= */
+
+.page-banner {
+    background-color: #173c2c;
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.page-banner h1 {
+    font-size: 45px;
+    color: #e5c47c;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    font-size: 17px;
+}
+
+.destinations-page {
+    padding: 65px 8%;
+}
+
+.destinations-page > h2 {
+    text-align: center;
+    color: #173c2c;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.destination-info {
+    padding: 20px;
+    text-align: left;
+}
+
+.destination-info h3 {
+    color: #173c2c;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.destination-info p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+
+    .page-banner h1 {
+        font-size: 32px;
+    }
+
+    .destinations-page {
+        padding: 40px 6%;
+    }
+
+    .destinations-page > h2 {
+        font-size: 25px;
+    }
+}
+
+/* TOUR PACKAGES PAGE */
+
+.packages-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.packages-section h2 {
+    font-size: 32px;
+    color: #174d36;
+    margin-bottom: 15px;
+}
+
+.packages-intro {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+}
+
+.packages-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    background: white;
+}
+
+.packages-table th {
+    background: #174d36;
+    color: #ffffff;
+    padding: 17px 12px;
+    font-size: 15px;
+}
+
+.packages-table td {
+    padding: 16px 12px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+.packages-table tbody tr:nth-child(even) {
+    background: #f2f5ef;
+}
+
+.packages-table tbody tr:hover {
+    background: #e8efdf;
+}
+
+.package-note {
+    margin-top: 50px;
+    padding: 35px 20px;
+    background: #174d36;
+    color: white;
+    border-radius: 12px;
+}
+
+.package-note h3 {
+    color: #e5bd  padding: 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .destination-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-content > p:not(.subtitle) {
+        font-size: 15px;
+    }
+
+    .intro {
+        padding: 50px 7%;
+    }
+
+    .popular,
+    .team {
+        padding: 45px 6%;
+    }
+
+    .intro h2,
+    .popular h2,
+    .team h2 {
+        font-size: 26px;
+    }
+
+    .destination-container {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card img {
+        height: 220px;
+    }
+
+    .team-card {
+        width: 100%;
+    }
+}
+
+/* =================================
+   DESTINATIONS PAGE
+================================= */
+
+.page-banner {
+    background-color: #173c2c;
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.page-banner h1 {
+    font-size: 45px;
+    color: #e5c47c;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    font-size: 17px;
+}
+
+.destinations-page {
+    padding: 65px 8%;
+}
+
+.destinations-page > h2 {
+    text-align: center;
+    color: #173c2c;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.destination-info {
+    padding: 20px;
+    text-align: left;
+}
+
+.destination-info h3 {
+    color: #173c2c;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.destination-info p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+
+    .page-banner h1 {
+        font-size: 32px;
+    }
+
+    .destinations-page {
+        padding: 40px 6%;
+    }
+
+    .destinations-page > h2 {
+        font-size: 25px;
+    }
+}
+
+/* TOUR PACKAGES PAGE */
+
+.packages-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.packages-section h2 {
+    font-size: 32px;
+    color: #174d36;
+    margin-bottom: 15px;
+}
+
+.packages-intro {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.table-container {
+    width: 100%;62;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.package-note p {
+    margin-bottom: 22px;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .packages-section {
+        padding: 40px 5%;
+    }
+
+    .packages-section h2 {
+        font-size: 25px;
+    }
+
+    .package-note h3 {
+        font-size: 21px;
+    }
+}
+
+/* BOOKING FORM PAGE */
+
+.booking-section {
+    padding: 60px 20px;
+    background: #f8f8f2;
+}
+
+.booking-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.booking-heading h2 {
+    color: #174d36;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.booking-heading p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.booking-form {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.10);
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #174d36;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #174d36;
+    box-shadow: 0 0 5px rgba(23,77,54,0.2);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.booking-form button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.form-message {
+    margin-top: 18px;
+    text-align: center;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .booking-form {
+        padding: 22px 16px;
+    }
+
+    .booking-heading h2 {
+        font-size: 26px;
+    }
+}
+
+/* ABOUT US PAGE */
+
+.about-section {
+    padding: 65px 8%;
+    background: #f8f8f2;
+}
+
+.about-content {
+    max-width: 950px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.about-content h2 {
+    color: #174d36;
+    font-size: 27px;
+    margin: 25px 0 12px;
+}
+
+.about-content p {
+    color: #555;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.about-list {
+    padding-left: 25px;
+    color: #555;
+}
+
+.about-list li {
+    margin-bottom: 10px;
+}
+
+.about-team {
+    padding: 50px 8%;
+    text-align: center;
+    background: #eef1e9;
+}
+
+.about-team h2 {
+    color: #174d36;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 600px) {
+    .about-section {
+        padding: 40px 6%;
+    }
+
+    .about-content h2 {
+        font-size: 23px;
+    }
+
+    .about-team h2 {
+        font-size: 25px;
+    }
+}
