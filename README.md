@@ -18,6 +18,8 @@ Discover Pakistan is a travel and tourism website designed to explore the beauti
 
 ## Live Website
 https://chghufranahmed019.github.io/SEMESTER-FINAL-PROJECT/
+## Project Link 
+https://chghufranahmed019.github.io/SEMESTER-FINAL-PROJECT/
 ## Technologies Used
 - HTML
 - CSS
